@@ -28,6 +28,6 @@ server.setErrorHandler((error, request, reply) => {
 })
 ```
 <p align='center'>
-    <img src="https://imgur.com/Xz8B1lS" width="800"/>
+    <img src="https://i.imgur.com/Xz8B1lS.png" width="800"/>
 </p>   
 postmanにエラー表示を指定した形にすることができる
