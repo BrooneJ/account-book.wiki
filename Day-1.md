@@ -10,7 +10,8 @@
   English:https://deno.com/blog/commonjs-is-hurting-javascript
   
 - fastifyにzodとfastify-type-provider-zodライブラリを入れる
-- さらに https://fastify.dev/docs/latest/Reference/Type-Providers/#type-definition-of-fastifyinstance--typeprovider　このページを参考してルータのschemaとreq, resが実際のものと違うとエラーが発生するようにする
+- さらに https://fastify.dev/docs/latest/Reference/Type-Providers/#type-definition-of-fastifyinstance--typeprovider　
+このページを参考してルータのschemaとreq, resが実際のものと違うとエラーが発生するようにする
 - error handling処理を加える
 - src/main.tsにserErrorHandlerを使って下記のように書くと
 ```ts
